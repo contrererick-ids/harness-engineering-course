@@ -12,7 +12,7 @@ In this course, **harness engineering** means everything you build *around* a mo
 | Prerequisites | Intermediate programming (Python required; JavaScript/TypeScript recommended), Git |
 | Balance | ~30% theory, ~70% practice |
 | Dedication | ~10 hours per unit of study; each module lists its estimated effort |
-| Total effort | ~360 hours |
+| Total effort | ~385 hours (about 39 blocks of 10 hours) |
 | Budget | Designed to work with **free tiers** and local models. Paid tools are optional and always marked as such |
 
 ## How the Repository Is Organized
