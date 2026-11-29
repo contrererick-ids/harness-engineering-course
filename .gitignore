@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Models and data
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.onnx
+data/raw/
+models/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
